@@ -1,0 +1,6 @@
+Integer sufficient-size and root checks PASS
+Selected buckets 4 of 210 at probability 40/63
+Selected cuts 22 of 462 at probability 44/63
+All feasible one-sided layers through six bits 504
+Complete blocks through eight bits 90
+PASS

@@ -1,0 +1,15 @@
+'OV.Numerics.countSum' does not depend on any axioms
+'OV.Numerics.countPrice' does not depend on any axioms
+'OV.Numerics.countExample' does not depend on any axioms
+'OV.Numerics.decisionRoot' does not depend on any axioms
+'OV.Numerics.decisionPrice' does not depend on any axioms
+'OV.Numerics.decisionExample' does not depend on any axioms
+'OV.Numerics.leftBracket' does not depend on any axioms
+'OV.Numerics.rightBracket' does not depend on any axioms
+'OV.Numerics.signedOrder' does not depend on any axioms
+'OV.Numerics.countCrossLo' does not depend on any axioms
+'OV.Numerics.countCrossHi' does not depend on any axioms
+'OV.Numerics.decCrossLo' does not depend on any axioms
+'OV.Numerics.decCrossHi' does not depend on any axioms
+'OV.Numerics.tableCount' does not depend on any axioms
+'OV.Numerics.tableDecision' does not depend on any axioms

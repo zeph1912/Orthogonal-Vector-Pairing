@@ -1,0 +1,4 @@
+Figure 1 counts, next tilts and both clipping boundaries J=2..9 PASS
+counting 1365 singleton pairs, 1296 multiset pairs, 243 adversarial pairs and K=7 recursion PASS
+decision 1365 singleton pairs, 1296 multiset pairs, 243 adversarial pairs and K=7 recursion PASS
+Integer choice, dense endpoint and three sufficient sizes PASS

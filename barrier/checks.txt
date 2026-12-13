@@ -1,0 +1,22 @@
+3.12.16 SymPy 1.14.0
+identity X ODE OK
+identity Y ODE OK
+identity join ODE OK
+identity edge gap ODE OK
+identity first segment join OK
+identity second segment join OK
+identity log derivative of M OK
+identity stationarity OK
+identity motion slack OK
+identity integrand Jensen identity OK
+identity flat reverse residual OK
+All integer scales n=1..12
+one-sided profiles 6187 unclipped negative costs 2884
+scaled simultaneous witnesses 241659 boundary cases 55868
+max exp(scaled correction) 6362685441135942358474828762538534230890216321/18446744073709551616
+s=1/20, d=26533/10000, strict upper base 52997/50000
+s=1/10, d=21819/10000, strict upper base 110621/100000
+s=3/20, d=15/8, strict upper base 28593/25000
+s=1/5, d=16319/10000, strict upper base 58627/50000
+s=1/4, d=887/625, strict upper base 119173/100000
+s=3/10, d=12201/10000, strict upper base 119961/100000

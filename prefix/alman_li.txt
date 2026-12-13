@@ -1,0 +1,3 @@
+C incidence degrees [[2, 2, 2, 1], [1, 2, 2, 1]]
+C tensor transpose full 16 x 16 and both polynomial identities PASS
+all first-success patterns for 1 to 8 trials PASS

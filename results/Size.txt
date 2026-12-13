@@ -1,0 +1,8 @@
+'OV.Size.count_parameters' depends on axioms: [propext, Quot.sound]
+'OV.Size.decision_parameters' depends on axioms: [propext, Quot.sound]
+'OV.Size.log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OV.Size.length_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OV.Size.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OV.Size.local_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OV.Size.total_slack' depends on axioms: [propext, Quot.sound]
+'OV.Size.worked_example' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+universal polynomial equalities: projection telescope, both end corrections, bilinear merge and two endpoints PASS
+exact trajectory prefixes 546875 active clamps 74380 PASS
+strict thresholds for c=3/2 with slack and decision crossover PASS

@@ -1,0 +1,21 @@
+3.12.16 SymPy 1.14.0
+M and k derivatives OK
+X ODE OK
+Y ODE OK
+glue ODE OK
+interior gap ODE OK
+scalar root ODE OK
+integrating factor derivative OK
+root integral derivative OK
+radial derivative OK
+envelope OK
+join Fp OK
+join Fq OK
+join intercept OK
+dual first log ratio OK
+dual second log ratio OK
+global algebraic sign OK
+parameter primitive OK
+spatial primitive OK
+ratio K OK
+rational reverse residual checks 1008 equalities 168

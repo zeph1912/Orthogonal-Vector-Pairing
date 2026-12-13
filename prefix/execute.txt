@@ -1,0 +1,12 @@
+verified exact block tables 90 through k=5, nine selector values, both semantics
+k 2 singleton ordered pairs across d=1..7 per mode 21844
+k 3 singleton ordered pairs across d=1..7 per mode 21844
+k 4 singleton ordered pairs across d=1..7 per mode 21844
+d=3 all ordered subset pairs per mode, k=2 65536
+d=4 all size-2 multiset pairs per mode, k 2 18496
+d=4 all size-2 multiset pairs per mode, k 3 18496
+adversarial pairs per mode d=10 k 3 144
+adversarial pairs per mode d=10 k 4 144
+all 1024 masks d=10,k=4 left counts (expanded,coalesced) starting with input [(1024, 1024), (3456, 2240), (7944, 4932), (23409, 21144)]
+verified bucket partitions 48 through k=6 and depth=3
+PASS
