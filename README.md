@@ -1,4 +1,4 @@
-# Orthogonal Vectors by Merging Gate Prefixes
+# Deterministic Algorithms for Orthogonal Vectors via a Tradeoff Between Gate Count and Degree
 
 **Authors**
 
