@@ -8,6 +8,8 @@
 
 December 12, 2026
 
+**Paper:** [arXiv:2612.21252](https://arxiv.org/abs/2612.21252)
+
 Given two lists of bit vectors, how many pairs have no 1 in a common position? Each vector can be sent to several gates for the first block of bits. If two vectors reach the same gate and have the same remaining bits, their continuations agree. The evaluator replaces the two records by one and adds their multiplicities. For the decision problem it can discard the multiplicity.
 
 This changes how we choose the gates. We bound the number of records both by the number of extensions of the input and by the number of possible gate prefixes and suffixes. The price θ interpolates between these bounds. A second parameter, the tilt, changes along a path to balance the two lists.
@@ -73,3 +75,19 @@ The last command runs all suites, including the checksum test. With the dependen
 * `Numerics.lean` verifies the integer inequalities behind the ten upper bounds, the two example rates and both cutoff enclosures by kernel reduction.
 
 The interpretation of the series, the continuous recurrence, its discretization and the full time analysis remain mathematical proofs in the paper. The Python program has no formal refinement proof. See `VERIFICATION.md` for precise assumptions and commands. The code, certificates and documentation in this archive are distributed under the MIT license.
+
+## How to cite
+
+If you use this work, please cite the paper:
+
+```bibtex
+@misc{yao2026orthogonalvectors,
+  author        = {Yao, Zhihao and Wang, Zhiwen and Liu, Sichao},
+  title         = {Deterministic Algorithms for {Orthogonal Vectors} via a Tradeoff Between Gate Count and Degree},
+  year          = {2026},
+  eprint        = {2612.21252},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DS},
+  url           = {https://arxiv.org/abs/2612.21252}
+}
+```
